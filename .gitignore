@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Kivy logs
+.kivy/
+
+# Firebase credentials - do NOT commit
+firebase_credentials.json
+
+# Optional: credentials folder pattern
+credentials/*.json
+*.secret.json
+
+# Ignore all JSON files by default (keep the example file tracked)
+*.json
+!firebase_credentials.example.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
